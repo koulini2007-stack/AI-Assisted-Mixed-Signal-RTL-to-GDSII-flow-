@@ -1,0 +1,30 @@
+* SPICE3 file created from AMUX2_3V_DH.ext - technology: sky130A
+
+.subckt AMUX2_3V_DH select I0 out I1 VGND VPWR
+X0 out a_238_198# I0 VPWR sky130_fd_pr__pfet_g5v0d10v5 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.5
+X1 I1 select out VPWR sky130_fd_pr__pfet_g5v0d10v5 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.5
+X2 a_238_198# select VPWR VPWR sky130_fd_pr__pfet_g5v0d10v5 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.5
+X3 out select I0 VGND sky130_fd_pr__nfet_g5v0d10v5 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.5
+X4 I1 a_238_198# out VGND sky130_fd_pr__nfet_g5v0d10v5 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.5
+X5 a_238_198# select VGND VGND sky130_fd_pr__nfet_g5v0d10v5 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.5
+C0 select I0 0.0516f
+C1 select VPWR 0.423f
+C2 select a_238_198# 0.63f
+C3 I1 select 0.0298f
+C4 out select 0.332f
+C5 VPWR I0 0.0497f
+C6 I0 a_238_198# 0.281f
+C7 VPWR a_238_198# 0.641f
+C8 I1 VPWR 0.0475f
+C9 I1 a_238_198# 0.13f
+C10 out I0 0.22f
+C11 out VPWR 0.09f
+C12 out a_238_198# 0.0608f
+C13 I1 out 0.22f
+C14 I1 VGND 0.258f
+C15 out VGND 0.17f
+C16 I0 VGND 0.0802f
+C17 select VGND 1.14f
+C18 VPWR VGND 3.38f
+C19 a_238_198# VGND 1.16f
+.ends
