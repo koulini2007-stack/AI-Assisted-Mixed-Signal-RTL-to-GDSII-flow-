@@ -1,0 +1,8 @@
+.subckt AMUX2_3V_DH select I0 out I1 VSS VDD
+XPI selb select VDD VDD sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5
+XNI selb select VSS VSS sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5
+XN0 I0 select out VSS sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5
+XP0 I0 selb out VDD sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5
+XN1 out selb I1 VSS sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5
+XP1 out select I1 VDD sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5
+.ends
