@@ -1,0 +1,23 @@
+.lib /home/mayookha_b/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.include ../spice/AMUX2_3V_DH_pex.spice
+Vdd VDD 0 3.3
+Vss VSS 0 0
+Vsel sel 0 pulse(0 3.3 100n 100p 100p 100n 200n)
+Vi1 I1 0 pulse(0 3.3 5n 100p 100p 10n 20n)
+Vi0 I0 0 pulse(0 3.3 115n 100p 100p 10n 20n)
+Xdut sel I0 out I1 VSS VDD AMUX2_3V_DH
+CL out 0 20f
+.tran 50p 200n
+.meas tran sel0_i1_pass FIND v(out) AT=10n
+.meas tran sel1_i1_blocked FIND v(out) AT=110n
+.meas tran sel1_i0_pass FIND v(out) AT=120n
+.meas tran tpd_lh TRIG v(I1) VAL=1.65 RISE=2 TARG v(out) VAL=1.65 RISE=2
+.meas tran tpd_hl TRIG v(I1) VAL=1.65 FALL=2 TARG v(out) VAL=1.65 FALL=2
+.meas tran t_rise TRIG v(out) VAL=0.33 RISE=2 TARG v(out) VAL=2.97 RISE=2
+.meas tran t_fall TRIG v(out) VAL=2.97 FALL=2 TARG v(out) VAL=0.33 FALL=2
+.meas tran sel1_i0_tpd TRIG v(I0) VAL=1.65 RISE=1 TD=100n TARG v(out) VAL=1.65 RISE=1 TD=100n
+.control
+run
+wrdata tb_post_new.csv v(sel) v(I0) v(I1) v(out)
+.endc
+.end
