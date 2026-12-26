@@ -47,25 +47,133 @@ select = 1 → out follows I1
 
 ## Current Status
 
-The work completed so far includes:
+# AI Assisted Mixed Signal RTL-to-GDSII Flow
 
-- Understanding the Week 5 task
-- Studying the existing MUX
-- Designing the transistor-level MUX
-- Selecting SKY130 devices
-- Creating the Xschem schematic
-- Generating the simulation netlist
-- Running ngspice simulation
-- Verifying both select states
-- Obtaining simulation waveforms
+Project:
+Recreating a mixed-signal RTL-to-GDSII flow using AI assistance.
+The design integrates a digital SPI controller with an analog 2:1 multiplexer hard macro using OpenLane and SKY130.
 
-## Remaining Planned Phases
 
-The following phases will be completed in subsequent stages:
+--------------------------------------------------
 
-- Existing MUX performance comparison
-- AI-assisted Magic layout generation
-- Iterative layout correction
+## Prompt 8: Analog MUX Blackbox Generation
+
+AI Tool:
+ChatGPT GPT-5.5
+
+Prompt:
+
+Generate an OpenLane compatible Verilog blackbox model for a SKY130 analog 2:1 multiplexer hard macro. 
+The macro should have input pins I0, I1, select and output pin out. 
+It should be treated as a blackbox during synthesis.
+
+Generated File:
+AMUX2_3V.v
+
+Purpose:
+
+The generated file provides a Verilog abstraction of the analog multiplexer.
+Since analog circuits cannot be synthesized by OpenLane digital flow, the macro is represented as a blackbox during synthesis.
+
+
+--------------------------------------------------
+
+## Prompt 9: SPI Slave RTL Generation
+
+AI Tool:
+ChatGPT GPT-5.5
+
+Prompt:
+
+Generate a synthesizable Verilog SPI slave module compatible with OpenLane and Yosys.
+The module should receive serial data using SCK, CSB, and SDI signals.
+It should generate an SDO output and store received bits into an internal register.
+
+Generated File:
+spi_slave.v
+
+Purpose:
+
+Creates the SPI communication block that receives digital commands used for controlling the analog multiplexer.
+
+
+--------------------------------------------------
+
+## Prompt 10: SPI Controller Wrapper Generation
+
+AI Tool:
+ChatGPT GPT-5.5
+
+Prompt:
+
+Generate a Verilog wrapper module named raven_spi for a mixed signal OpenLane design.
+The module should instantiate the SPI slave and use the received SPI data to generate a select signal for a 2:1 analog multiplexer.
+
+Generated File:
+raven_spi.v
+
+Purpose:
+
+Acts as the digital control block between the SPI interface and the analog multiplexer select input.
+
+
+--------------------------------------------------
+
+## Prompt 11: Mixed Signal Top Module Generation
+
+AI Tool:
+ChatGPT GPT-5.5
+
+Prompt:
+
+Generate a top level Verilog module for a SKY130 mixed signal OpenLane design.
+The design should instantiate a raven_spi digital controller and AMUX2_3V analog hard macro.
+The SPI controller output should drive the select pin of the analog multiplexer.
+
+Generated File:
+design_mux.v
+
+Purpose:
+
+Integrates the digital SPI control logic with the analog multiplexer macro to create the complete mixed signal design.
+
+
+--------------------------------------------------
+
+## Prompt 12: OpenLane Configuration Generation
+
+AI Tool:
+ChatGPT GPT-5.5
+
+Prompt:
+
+Generate an OpenLane config.tcl file for SKY130 RTL-to-GDSII implementation.
+The design should include Verilog RTL files, an external analog macro LEF file, LIB timing file and GDS file.
+
+Generated File:
+config.tcl
+
+Purpose:
+
+Provides OpenLane environment settings required for synthesis, floorplanning, placement, routing and final GDS generation.
+
+
+--------------------------------------------------
+
+## Prompt 13: Debugging Assistance
+
+AI Tool:
+ChatGPT GPT-5.5
+
+Prompt:
+
+Analyze OpenLane errors during synthesis, placement, routing and signoff stages.
+Suggest modifications required in RTL, LEF, LIB or configuration files.
+
+Purpose:
+
+AI assistance was used to debug tool errors and successfully complete the mixed signal RTL-to-GDSII flow.
+
 - Magic DRC
 - Layout extraction
 - Netgen LVS
