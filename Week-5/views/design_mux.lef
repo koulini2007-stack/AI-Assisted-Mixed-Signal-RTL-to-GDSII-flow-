@@ -1,0 +1,218 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO design_mux
+  CLASS BLOCK ;
+  FOREIGN design_mux ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 200.000 BY 200.000 ;
+  PIN CSB
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met2 ;
+        RECT 196.510 196.000 196.790 200.000 ;
+    END
+  END CSB
+  PIN RST
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.126000 ;
+    PORT
+      LAYER met2 ;
+        RECT 96.690 0.000 96.970 4.000 ;
+    END
+  END RST
+  PIN SCK
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.852000 ;
+    PORT
+      LAYER met3 ;
+        RECT 196.000 95.240 200.000 95.840 ;
+    END
+  END SCK
+  PIN SDI
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.196500 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 102.040 4.000 102.640 ;
+    END
+  END SDI
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met4 ;
+        RECT 24.340 10.640 25.940 187.920 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 54.340 10.640 55.940 187.920 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 84.340 10.640 85.940 75.860 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 84.340 102.500 85.940 187.920 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 114.340 10.640 115.940 187.920 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 144.340 10.640 145.940 187.920 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 174.340 10.640 175.940 187.920 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 30.030 194.360 31.630 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 60.030 194.360 61.630 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 90.030 194.360 91.630 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 120.030 194.360 121.630 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 150.030 194.360 151.630 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 180.030 194.360 181.630 ;
+    END
+  END VGND
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met4 ;
+        RECT 21.040 10.640 22.640 187.920 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 51.040 10.640 52.640 187.920 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 81.040 10.640 82.640 75.860 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 81.040 102.500 82.640 187.920 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 111.040 10.640 112.640 187.920 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 141.040 10.640 142.640 187.920 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 171.040 10.640 172.640 187.920 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 26.730 194.360 28.330 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 56.730 194.360 58.330 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 86.730 194.360 88.330 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 116.730 194.360 118.330 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 146.730 194.360 148.330 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 176.730 194.360 178.330 ;
+    END
+  END VPWR
+  PIN mask_rev_in
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.196500 ;
+    PORT
+      LAYER met2 ;
+        RECT 0.090 0.000 0.370 4.000 ;
+    END
+  END mask_rev_in
+  PIN out
+    DIRECTION OUTPUT TRISTATE ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met2 ;
+        RECT 3.310 196.000 3.590 200.000 ;
+    END
+  END out
+  PIN select
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met2 ;
+        RECT 99.910 196.000 100.190 200.000 ;
+    END
+  END select
+  PIN trap
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.196500 ;
+    PORT
+      LAYER met2 ;
+        RECT 193.290 0.000 193.570 4.000 ;
+    END
+  END trap
+  OBS
+      LAYER li1 ;
+        RECT 5.520 10.795 194.120 187.765 ;
+      LAYER met1 ;
+        RECT 0.070 10.640 196.810 187.920 ;
+      LAYER met2 ;
+        RECT 0.100 195.720 3.030 196.000 ;
+        RECT 3.870 195.720 99.630 196.000 ;
+        RECT 100.470 195.720 196.230 196.000 ;
+        RECT 0.100 4.280 196.780 195.720 ;
+        RECT 0.650 4.000 96.410 4.280 ;
+        RECT 97.250 4.000 193.010 4.280 ;
+        RECT 193.850 4.000 196.780 4.280 ;
+      LAYER met3 ;
+        RECT 3.990 103.040 196.570 187.845 ;
+        RECT 4.400 101.640 196.570 103.040 ;
+        RECT 3.990 96.240 196.570 101.640 ;
+        RECT 3.990 94.840 195.600 96.240 ;
+        RECT 3.990 10.715 196.570 94.840 ;
+      LAYER met4 ;
+        RECT 81.040 86.460 85.940 91.900 ;
+  END
+END design_mux
+END LIBRARY
+
