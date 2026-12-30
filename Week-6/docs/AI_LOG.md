@@ -25,3 +25,6 @@ Step-by-step commands; then the GitHub repository link. The AI read the reposito
 AI preview at tt/3.3 V/27 C on the committed Week-5 netlists: pre- and post-layout PASS.
 
 ## My runs (add your failures, debugging steps and corrected results)
+
+- Clean clone of commit bce72b4: DRC, extraction, LVS, PVT (54 points), OpenLane and STA all PASS.
+- signoff/reference/pvt_results.csv was missing from that commit, so the clean-clone PVT CSV was compared with the first run's CSV directly. The reference file was added afterwards.

@@ -1,0 +1,5 @@
+[PASS] drc: 0 violations
+[PASS] extract: LVS and parasitic-C netlists written
+[PASS] lvs: circuits match uniquely
+[PASS] openlane: all checks passed
+[PASS] sta: wns=0.0 tns=0.0 reports_with_violations=[]

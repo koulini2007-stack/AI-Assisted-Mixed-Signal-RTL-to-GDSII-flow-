@@ -1,0 +1,69 @@
+bce72b4b616704ec0a05428e566268b78e8a4b1a
+prelayout tt 3.0 27 PASS
+prelayout ss 3.0 -40 PASS
+prelayout tt 3.3 27 PASS
+prelayout ss 3.0 27 PASS
+prelayout tt 3.3 -40 PASS
+prelayout tt 3.3 125 PASS
+prelayout tt 3.0 125 PASS
+prelayout tt 3.6 27 PASS
+prelayout tt 3.6 -40 PASS
+prelayout tt 3.6 125 PASS
+prelayout ss 3.0 125 PASS
+prelayout tt 3.0 -40 PASS
+prelayout ss 3.3 -40 PASS
+prelayout ss 3.3 27 PASS
+prelayout ff 3.3 -40 PASS
+prelayout ss 3.3 125 PASS
+prelayout ss 3.6 27 PASS
+prelayout ff 3.0 125 PASS
+prelayout ff 3.3 27 PASS
+prelayout ff 3.0 27 PASS
+prelayout ff 3.0 -40 PASS
+prelayout ss 3.6 125 PASS
+prelayout ff 3.3 125 PASS
+prelayout ss 3.6 -40 PASS
+prelayout ff 3.6 -40 PASS
+prelayout ff 3.6 27 PASS
+prelayout ff 3.6 125 PASS
+postlayout tt 3.3 -40 PASS
+postlayout tt 3.0 125 PASS
+postlayout tt 3.3 125 PASS
+postlayout tt 3.3 27 PASS
+postlayout tt 3.6 -40 PASS
+postlayout tt 3.6 27 PASS
+postlayout tt 3.6 125 PASS
+postlayout tt 3.0 27 PASS
+postlayout tt 3.0 -40 PASS
+postlayout ss 3.0 -40 PASS
+postlayout ss 3.0 27 PASS
+postlayout ss 3.0 125 PASS
+postlayout ss 3.3 -40 PASS
+postlayout ss 3.3 27 PASS
+postlayout ss 3.6 -40 PASS
+postlayout ss 3.6 125 PASS
+postlayout ss 3.3 125 PASS
+postlayout ff 3.0 -40 PASS
+postlayout ff 3.0 125 PASS
+postlayout ss 3.6 27 PASS
+postlayout ff 3.0 27 PASS
+postlayout ff 3.3 -40 PASS
+postlayout ff 3.3 27 PASS
+postlayout ff 3.3 125 PASS
+postlayout ff 3.6 -40 PASS
+postlayout ff 3.6 27 PASS
+postlayout ff 3.6 125 PASS
+[PASS] pvt: 54 points, 0 failing
+# Final sign-off
+
+| Check | Result | Detail |
+|---|---|---|
+| drc | PASS | 0 violations |
+| extract | PASS | LVS and parasitic-C netlists written |
+| lvs | PASS | circuits match uniquely |
+| pvt | PASS | 54 points, 0 failing |
+| openlane | PASS | all checks passed |
+| sta | PASS | wns=0.0 tns=0.0 reports_with_violations=[] |
+
+**Overall: PASS**
+REPRODUCE: PASS
