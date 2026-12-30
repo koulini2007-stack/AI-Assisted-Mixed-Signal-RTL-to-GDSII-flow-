@@ -1,0 +1,4 @@
+results/sim/**/*.raw
+results/extract/*.ext
+__pycache__/
+openlane/*/runs/

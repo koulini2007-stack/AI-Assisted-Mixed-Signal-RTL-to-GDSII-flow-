@@ -1,0 +1,48 @@
+Warning: m=xx on .subckt line will override multiplier m hierarchy!
+
+
+Note: Compatibility modes selected: hs a
+
+
+Circuit: * auto-generated
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        3.6
+in0                                          0
+in1                                          0
+sel                                        3.6
+selb                                         0
+out                                1.74619e-08
+vselb#branch                                 0
+vsel#branch                                  0
+vin1#branch                        3.89295e-12
+vin0#branch                        1.16774e-11
+vdd#branch                        -1.34841e-10
+
+ Reference value :  0.00000e+00
+ Reference value :  6.63000e-09
+ Reference value :  1.13300e-08
+ Reference value :  1.59900e-08
+ Reference value :  1.92500e-08
+ Reference value :  2.18700e-08
+ Reference value :  2.86700e-08
+ Reference value :  2.97700e-08
+ Reference value :  3.30900e-08
+ Reference value :  3.67100e-08
+ Reference value :  3.81700e-08
+ Reference value :  4.16900e-08
+No. of Data Rows : 2270
+tplh                =  4.650883e-10 targ=  5.515088e-09 trig=  5.050000e-09
+tphl                =  3.977504e-10 targ=  2.554775e-08 trig=  2.515000e-08
+tr                  =  1.716501e-09 targ=  6.824886e-09 trig=  5.108385e-09
+tf                  =  8.726774e-10 targ=  2.609405e-08 trig=  2.522137e-08
+ngspice-45.2 done

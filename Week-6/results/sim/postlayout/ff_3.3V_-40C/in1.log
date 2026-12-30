@@ -1,0 +1,106 @@
+Warning: m=xx on .subckt line will override multiplier m hierarchy!
+
+
+Note: Compatibility modes selected: hs a
+
+
+Circuit: * auto-generated
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = -40.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        3.3
+in1                                          0
+in0                                          0
+sel                                          0
+selb                                       3.3
+out                                9.01355e-09
+vselb#branch                                 0
+vsel#branch                                  0
+vin0#branch                        3.30004e-12
+vin1#branch                        9.90004e-12
+vdd#branch                          -1.686e-11
+
+ Reference value :  0.00000e+00
+ Reference value :  4.00000e-13
+ Reference value :  1.60000e-12
+ Reference value :  6.40000e-12
+ Reference value :  2.56000e-11
+ Reference value :  6.56000e-11
+ Reference value :  1.44560e-09
+ Reference value :  1.74560e-09
+ Reference value :  1.78560e-09
+ Reference value :  1.82560e-09
+ Reference value :  2.86560e-09
+ Reference value :  2.90560e-09
+ Reference value :  4.06560e-09
+ Reference value :  4.12560e-09
+ Reference value :  4.16560e-09
+ Reference value :  4.20560e-09
+ Reference value :  4.22560e-09
+ Reference value :  5.11400e-09
+ Reference value :  5.83000e-09
+ Reference value :  6.39000e-09
+ Reference value :  6.45000e-09
+ Reference value :  6.49000e-09
+ Reference value :  6.53000e-09
+ Reference value :  6.59000e-09
+ Reference value :  6.67000e-09
+ Reference value :  7.79000e-09
+ Reference value :  7.83000e-09
+ Reference value :  7.93000e-09
+ Reference value :  7.97000e-09
+ Reference value :  8.03000e-09
+ Reference value :  8.09000e-09
+ Reference value :  8.13000e-09
+ Reference value :  8.17000e-09
+ Reference value :  8.19000e-09
+ Reference value :  8.23000e-09
+ Reference value :  8.53000e-09
+ Reference value :  8.57000e-09
+ Reference value :  8.93000e-09
+ Reference value :  9.09000e-09
+ Reference value :  9.13000e-09
+ Reference value :  9.17000e-09
+ Reference value :  9.21000e-09
+ Reference value :  9.25000e-09
+ Reference value :  9.81000e-09
+ Reference value :  9.85000e-09
+ Reference value :  9.89000e-09
+ Reference value :  9.93000e-09
+ Reference value :  9.99000e-09
+ Reference value :  1.00500e-08
+ Reference value :  1.01100e-08
+ Reference value :  1.04300e-08
+ Reference value :  1.04900e-08
+ Reference value :  1.05500e-08
+ Reference value :  1.59300e-08
+ Reference value :  2.06300e-08
+ Reference value :  2.06700e-08
+ Reference value :  2.07100e-08
+ Reference value :  2.19900e-08
+ Reference value :  2.34500e-08
+ Reference value :  2.51060e-08
+ Reference value :  2.57500e-08
+ Reference value :  2.62900e-08
+ Reference value :  2.84300e-08
+ Reference value :  2.84900e-08
+ Reference value :  2.86500e-08
+ Reference value :  2.86900e-08
+ Reference value :  2.87300e-08
+ Reference value :  2.87900e-08
+ Reference value :  3.53700e-08
+ Reference value :  4.50000e-08
+No. of Data Rows : 2270
+tplh                =  3.859247e-10 targ=  5.435925e-09 trig=  5.050000e-09
+tphl                =  3.403302e-10 targ=  2.549033e-08 trig=  2.515000e-08
+tr                  =  1.378733e-09 targ=  6.469415e-09 trig=  5.090682e-09
+tf                  =  6.651733e-10 targ=  2.587995e-08 trig=  2.521477e-08
+ngspice-45.2 done

@@ -1,0 +1,20 @@
+
+Magic 8.3 revision 413 - Compiled on Wed Jul 12 10:04:40 UTC 2023.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Using technology "sky130A", version 1.0.493-0-g0fe599b
+Cell AMUX2_3V_DH read from path /openlane/designs/amux/Week-6/layout
+BBOX 0 0 1080 1088
+DRC style is now "drc(full)"
+DRC_COUNT 0
+Loading DRC CIF style.
+DRC_WHY {Metal1 overlap of local interconnect contact < 0.06um in one direction (met1.5)} {{92 386 104 398} {114 386 126 398} {250 386 262 398}} {Metal1 overlap of local interconnect contact < 0.03um (met1.4)} {{92 380 126 386} {250 380 274 386} {268 380 274 386}} {Metal2 overlap of Via1 < 0.03um in one direction (met2.5 - met2.4)} {{156 482 162 488} {214 482 220 488} {824 827 830 833} {488 775 494 781} {482 781 488 787} {540 781 546 787} {534 775 540 781} {824 781 830 787} {818 833 824 839} {818 775 824 781} {162 488 168 494} {208 488 214 494} {272 434 278 440} {266 440 272 446} {324 440 330 446} {318 434 324 440} {766 160 772 166} {772 166 778 172} {772 108 778 114} {766 114 772 120}}

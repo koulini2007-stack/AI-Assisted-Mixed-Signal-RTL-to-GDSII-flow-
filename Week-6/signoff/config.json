@@ -1,0 +1,31 @@
+{
+  "cell": "AMUX2_3V_DH",
+  "mag": "layout/AMUX2_3V_DH.mag",
+  "schematic": "../Week-5/netlist/AMUX2_3V_DH_sch_pwr.spice",
+  "ports": {},
+  "sel0_input": "in1",
+  "corners": [
+    "tt",
+    "ss",
+    "ff"
+  ],
+  "vdd": [
+    3.0,
+    3.3,
+    3.6
+  ],
+  "temps": [
+    -40,
+    27,
+    125
+  ],
+  "cload": "100f",
+  "acc_limit_mv": 10,
+  "delay_limit_ns": 10,
+  "edge_limit_ns": 10,
+  "openlane": {
+    "design_dir": "openlane/amux_top",
+    "tag": "signoff",
+    "macro": "AMUX2_3V_DH"
+  }
+}

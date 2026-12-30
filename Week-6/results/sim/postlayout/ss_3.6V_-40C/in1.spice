@@ -1,0 +1,20 @@
+* auto-generated
+.lib "/home/mayookha_b/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.tech/ngspice/sky130.lib.spice" ss
+.include "/home/mayookha_b/openlane/designs/amux/Week-6/results/extract/AMUX2_3V_DH_pex.spice"
+.temp -40
+Vdd vdd 0 3.6
+Vin1 in1 0 PULSE(0 3.6 5n 100p 100p 20n 40n)
+Vin0 in0 0 0
+Vsel sel 0 0
+Vselb selb 0 3.6
+Xdut sel in0 out in1 0 vdd AMUX2_3V_DH
+Cl out 0 100f
+.control
+tran 20p 45n
+meas tran tplh trig v(in1) val=1.8 rise=1 targ v(out) val=1.8 rise=1
+meas tran tphl trig v(in1) val=1.8 fall=1 targ v(out) val=1.8 fall=1
+meas tran tr trig v(out) val=0.36000000000000004 rise=1 targ v(out) val=3.24 rise=1
+meas tran tf trig v(out) val=3.24 fall=1 targ v(out) val=0.36000000000000004 fall=1
+quit
+.endc
+.end
